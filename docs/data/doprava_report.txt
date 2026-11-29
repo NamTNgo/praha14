@@ -1,7 +1,7 @@
 ulic z RÚIAN: 506
-DATEX: staženo 33234521 B za 1 s (pokus 1)
-DATEX: 4125 situačních záznamů -> 7 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 3933 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 48 prošlé
-  jiné druhy událostí: [('publicevent', 36), ('weatherrelatedroadconditions', 24), ('conditions', 23), ('environmentalobstruction', 13), ('carparks', 13), ('abnormaltraffic', 12), ('authorityoperation', 8), ('nonweatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1)]
+DATEX: staženo 29888177 B za 1 s (pokus 1)
+DATEX: 3901 situačních záznamů -> 6 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 3761 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 47 prošlé
+  jiné druhy událostí: [('publicevent', 28), ('environmentalobstruction', 13), ('carparks', 13), ('authorityoperation', 10), ('abnormaltraffic', 8), ('conditions', 6), ('weatherrelatedroadconditions', 3), ('generalinstructionormessagetoroadusers', 1), ('nonweatherrelatedroadconditions', 1)]
 čištění P14: 1 PDF na https://www.praha14.cz/urad-mestske-casti/blokove-cisteni-ulic/
   https://www.praha14.cz/app/uploads/sites/2/2026/10/TSK.pdf -> 9908 znaků textu
   bloků: 20, budoucích záznamů: 0
@@ -14,10 +14,10 @@ uzavírky P9 strana 2: 12 bloků
 uzavírky P9 strana 3: 1 bloků
 uzavírky P14 strana 1: 7 bloků
 uzavírky P14 strana 1: 15 bloků
-sloučení: 7 z NDIC + 4 z aktualit MČ (0 duplicit zahozeno)
-uzavirky: 11 záznamů
+sloučení: 6 z NDIC + 4 z aktualit MČ (0 duplicit zahozeno)
+uzavirky: 10 záznamů
 zastavky: 260 záznamů
-výluky PID: 4 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
+výluky PID: 1 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
   UKÁZKA:
-    {"priority": "normal", "display_type": "general", "text": "Provoz TRAM v úseku Vozovna Žižkov - Palmovka do 15:30 hod. přerušen.  Zastávka náhradních BUS X9 a X31 je v ul. Na Vápence.", "text_en": "No tram service between Vozovna Žižkov and Palmovka. The stop for replacement buses X9 and X31 is located in Na Vápence street.", "related_stops": [{"id": "U837Z1P", "name": "Vozovna Žižkov", "platform_code": "A"}], "valid_from": "2026-11-28T08:50:00+01:00", "valid_to": "2026-11-28T15:25:00+01:00", "repeat": {"time_start": null, "time_end": null}, "id": "06a038ed-07db-4148-bfde-d9a5883128fe"}
-pid: 3 záznamů
+    {"priority": "low", "display_type": "general", "text": "Autobusy zde budou zastavovat od 23. prosince.", "text_en": "Buses will halt here from December 23rd.", "related_stops": [{"id": "U1714Z2", "name": "Kytín,náves", "platform_code": "B"}], "valid_from": "2026-11-20T15:34:00+01:00", "valid_to": "2026-12-22T23:59:00+01:00", "repeat": {"time_start": null, "time_end": null}, "id": "7d28a52d-e3fa-4c4c-830e-1f0b52eb205f"}
+pid: 0 záznamů
