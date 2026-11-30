@@ -1,7 +1,7 @@
 ulic z RÚIAN: 506
-DATEX: staženo 29888177 B za 1 s (pokus 1)
-DATEX: 3901 situačních záznamů -> 6 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 3761 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 47 prošlé
-  jiné druhy událostí: [('publicevent', 28), ('environmentalobstruction', 13), ('carparks', 13), ('authorityoperation', 10), ('abnormaltraffic', 8), ('conditions', 6), ('weatherrelatedroadconditions', 3), ('generalinstructionormessagetoroadusers', 1), ('nonweatherrelatedroadconditions', 1)]
+DATEX: staženo 27406700 B za 1 s (pokus 1)
+DATEX: 3822 situačních záznamů -> 3 prací/uzavírek + 1 nehod pro P9/14; zahozeno: 3640 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 46 prošlé
+  jiné druhy událostí: [('conditions', 31), ('publicevent', 24), ('abnormaltraffic', 23), ('authorityoperation', 19), ('environmentalobstruction', 13), ('carparks', 13), ('weatherrelatedroadconditions', 2), ('disturbanceactivity', 2), ('poorenvironmentconditions', 2), ('generalinstructionormessagetoroadusers', 1), ('nonweatherrelatedroadconditions', 1)]
 čištění P14: 1 PDF na https://www.praha14.cz/urad-mestske-casti/blokove-cisteni-ulic/
   https://www.praha14.cz/app/uploads/sites/2/2026/10/TSK.pdf -> 9908 znaků textu
   bloků: 20, budoucích záznamů: 0
@@ -14,10 +14,10 @@ uzavírky P9 strana 2: 12 bloků
 uzavírky P9 strana 3: 1 bloků
 uzavírky P14 strana 1: 7 bloků
 uzavírky P14 strana 1: 15 bloků
-sloučení: 6 z NDIC + 4 z aktualit MČ (0 duplicit zahozeno)
-uzavirky: 10 záznamů
+sloučení: 3 z NDIC + 4 z aktualit MČ (0 duplicit zahozeno)
+uzavirky: 7 záznamů
 zastavky: 260 záznamů
-výluky PID: 1 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
+výluky PID: 2 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
   UKÁZKA:
-    {"priority": "low", "display_type": "general", "text": "Autobusy zde budou zastavovat od 23. prosince.", "text_en": "Buses will halt here from December 23rd.", "related_stops": [{"id": "U1714Z2", "name": "Kytín,náves", "platform_code": "B"}], "valid_from": "2026-11-20T15:34:00+01:00", "valid_to": "2026-12-22T23:59:00+01:00", "repeat": {"time_start": null, "time_end": null}, "id": "7d28a52d-e3fa-4c4c-830e-1f0b52eb205f"}
+    {"priority": "low", "display_type": "inline", "text": "V úseku \"Anděl - Lihovar\" je přerušen provoz TRAM,  náhradní autobusová doprava X20 je provozována v úseku \"Anděl (ul. Nádražní) - Smíchovské nádraží - Lihovar - Dvorce\"", "text_en": null, "related_stops": [{"id": "U458Z16", "name": "Smíchovské nádraží", "platform_code": "H"}, {"id": "U458Z17P", "name": "Smíchovské nádraží", "platform_code": "D"}, {"id": "U458Z2P", "name": "Smíchovské nádraží", "platform_code": "B"}, {"id": "U458Z421", "name": "Smíchovské nádraží", "platform_code": "N"}, {"id": "U458Z7", "name": "Smíchovské nádraží", "platform_code": "C"}, {"id": "U458Z8P", "name": "Smíchovské nádraží", "platform_code": "V"}, {"id": "U458Z9P", "name": "Smíchovské nádraží", "platform_code": "E"}, {"id": "U1040Z1P", "name": "Anděl", "platform_code": "A"}, {"id": "U1040Z12P", "name": "Anděl", "platform_code": "F"}, {"id": "U1040Z2P", "name": "Anděl", "platform_code": "B"}, {"id": "U1040Z3P", "name": "Anděl", "platform_code": "C"}, {"id": "U1040Z4P", "name": "Anděl", "platform_code": "D"}, {"id": "U110Z12P", "name": "Dvorce", "platform_code": "C"}, {"id": "U110Z13P", "name": "Dvorce", "platform_code": "D"}, {"id": "U337Z12P", "
 pid: 0 záznamů
