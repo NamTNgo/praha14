@@ -1,3 +1,2 @@
-DATEX: staženo 27529267 B za 19 s (pokus 1)
-DATEX: 3689 situačních záznamů -> 4 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 3563 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 47 prošlé
-  jiné druhy událostí: [('publicevent', 23), ('environmentalobstruction', 13), ('carparks', 13), ('abnormaltraffic', 9), ('authorityoperation', 8), ('conditions', 3), ('nonweatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1), ('weatherrelatedroadconditions', 1)]
+DATEX: staženo 27925860 B za 1 s (pokus 1)
+nehody SELHALY: no element found: line 885, column 115476
