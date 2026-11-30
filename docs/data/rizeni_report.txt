@@ -1,4 +1,7 @@
-Praha 9: na desce 77 vyhlášek
+Praha 9: na desce 79 vyhlášek
 Praha 14: vyhlášek odboru výstavby 1
-nových stavebních vyhlášek ke zpracování: 0
-záměrů v datech: 26 (s polohou 25), dopravních opatření: 2
+nových stavebních vyhlášek ke zpracování: 3
+  + [jes] Polyfunkční dům Lovosická · Demolice · ulice Jetřichovická (ulice)
+  + [jes] Nástavba a přístavba RD Zárybská 349/15 · Nástavba · Zárybská 349/15 (adresa)
+  + [rozhodnuto] Příjezdová komunikace záměrů Praga Student Housing a · Komunikace · Kolbenova 923/34a (adresa)
+záměrů v datech: 29 (s polohou 28), dopravních opatření: 2
