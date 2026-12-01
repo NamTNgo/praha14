@@ -1,3 +1,2 @@
-událostí PVK celkem: 20, v Praze 9/14: 2 (probíhá 1, plánované 1), náhradních zásobování: 0
-  probiha 2026-12-01T00:10 – 2026-12-01T17:00  7 adres  Svatoňovická 243
+událostí PVK celkem: 19, v Praze 9/14: 1 (probíhá 0, plánované 1), náhradních zásobování: 0
   planovana 2026-12-02T08:00 – 2026-12-02T15:00  16 adres  Počernická 25
