@@ -1,4 +1,4 @@
 událostí PVK celkem: 21, v Praze 9/14: 3 (probíhá 1, plánované 2), náhradních zásobování: 0
-  probiha 2026-12-01T00:10 – 2026-12-01T17:00  7 adres  Hrabačovská 223
+  probiha 2026-12-01T00:10 – 2026-12-01T17:00  7 adres  Hrabačovská 190
   planovana 2026-12-01T08:00 – 2026-12-01T15:00  1 adres  Aloisovská 48
-  planovana 2026-12-02T08:00 – 2026-12-02T15:00  16 adres  Slunečná 5
+  planovana 2026-12-02T08:00 – 2026-12-02T15:00  16 adres  Počernická 21
