@@ -1,15 +1,14 @@
 záznamů: 91
 podle typu: {"ms": 34, "ss": 35, "zs": 22}
 podle MČ: {"9": 58, "14": 33}
-podle zřizovatele (s/p/c/?): {"p": 46, "s": 67}
+podle zřizovatele (s/p/c/?): {"p": 45, "s": 67}
 s webem: 77, s e-mailem: 91
 právní forma zřizovatele | sektor | název (kontrola třídění):
   21x 811|s|Městská část Praha 14
   20x 811|s|Městská část Praha 9
-  16x 804|s|Hlavní město Praha
-  6x 804|s|HLAVNÍ MĚSTO PRAHA
+  14x 804|s|Hlavní město Praha
+  8x 804|s|HLAVNÍ MĚSTO PRAHA
   2x 112|p|Střední škola kosmetiky a hotelnictví BE
-  2x 141|p|The English College in Prague - Anglické
   2x 112|p|Soukromá střední odborná škola a Soukrom
   2x 112|p|Gymnázium Františka Křižíka a základní š
   2x 141|p|Základní škola a mateřská škola Basic Pr
@@ -20,6 +19,7 @@ právní forma zřizovatele | sektor | název (kontrola třídění):
   1x 112|p|Soukromá základní škola UNIVERZUM s.r.o.
   1x 112|p|Soukromé střední odborné učiliště ATHOZ,
   1x 141|p|Gymnázium J. Seiferta o.p.s.
+  1x 141|p|The English College in Prague - Anglické
   1x 112|p|Soukromá střední škola výpočetní technik
   1x 112|p|Soukromá střední odborná škola START, s.
   1x 112|p|Střední odborná škola  uměleckořemeslná 
@@ -51,7 +51,7 @@ právní forma zřizovatele | sektor | název (kontrola třídění):
   1x 112|p|Bezpečnostně právní akademie Praha, s.r.
   1x 112|p|Mateřská škola Little FLOW s.r.o.
 bez zřizovatele: 
-mimo Prahu 9/14 (nespárováno): 15352
+mimo Prahu 9/14 (nespárováno): 15351
 Praha 9/14 bez shody adresy: 93
   MŠ BERUŠKA, s.r.o. | K železnici 307/ | Praha 9 Běchovice
   Obch. akademie Praha, s.r.o. | Vinořská 163/17 | Praha 9 Satalice
@@ -116,18 +116,18 @@ Praha 9/14 bez shody adresy: 93
 přeskočené druhy:
   5851x L11|Školní jídelna
   4280x G21|Školní družina
-  3027x L13|Školní jídelna - výdejna
-  798x G22|Školní klub
+  3028x L13|Školní jídelna - výdejna
+  797x G22|Školní klub
   532x F10|Základní umělecká škola
   379x H22|Domov mládeže
-  269x G11|Dům dětí a mládeže
+  268x G11|Dům dětí a mládeže
   168x E00|Vyšší odborná škola
   137x J11|Dětský domov
   105x K20|Speciálně pedagogické centrum
   72x G40|Zařízení pro další vzdělávání pedagogických pracovníků
   68x H21|Internát
   68x L15|Výdejna lesní mateřské školy
-  56x G11|Středisko volného času
+  57x G11|Středisko volného času
   56x F20|Jazyková škola s právem státní jazykové zkoušky
   55x L12|Školní jídelna - vývařovna
   46x K10|Pedagogicko-psychologická poradna
