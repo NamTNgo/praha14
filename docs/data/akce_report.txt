@@ -1,9 +1,9 @@
 p9: 23 akcí
 p14: 10 akcí
-mkp: 40 akcí
+mkp: 37 akcí
 
-celkem 73 akcí; kategorie: {'vzd': 10, 'vys': 5, 'sen': 12, 'kult': 17, 'deti': 29}
-s fotkou: 71, se souřadnicemi: 58, zdarma: 51, zrušeno: 1
+celkem 70 akcí; kategorie: {'vzd': 10, 'vys': 5, 'sen': 10, 'kult': 17, 'deti': 28}
+s fotkou: 68, se souřadnicemi: 55, zdarma: 48, zrušeno: 2
   [p14 vzd] 2026-09-22T16:00 → 2027-06-29 | Angličtina v knihovně |  | Hloubětínská 1138/5
   [p9 vys] 2026-11-10 → 2026-12-10 | T. svatošová - Aequilibrium | Galerie 9 | Sokolovská 324 📷
   [p9 sen] 2026-11-10T14:00 → 2026-12-03T14:00 | Vysočanská V - "Véčka" akce pro seniory |  | Sokolovská 14/324 📷
@@ -11,11 +11,8 @@ s fotkou: 71, se souřadnicemi: 58, zdarma: 51, zrušeno: 1
   [p9 sen] 2026-12-02T14:00 → 2026-12-03T14:00 | Vánoce pro seniory - vystoupení v Divadle Gong |  |  📷
   [p9 vzd] 2026-12-02T17:00 → 2026-12-16T17:00 | Kreativní dílna v Galerii 9 |  | Sokolovská 324/14 📷
   [p14 kult] 2026-12-03T12:00 → 2026-12-03T12:00 | Vánoční setkání s petanque | Plechárna černý Most | Bryksova 1002/20 📷
-  [mkp sen] 2026-12-03T14:00 → 2026-12-03T15:00 | Cvičení na židlích se sdílením zkušeností | Knihovna Černý Most | Bobkova 534/47 📷
-  [mkp sen] 2026-12-03T14:00 → 2026-12-03T16:00 | Digitální poradna v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
   [p9 sen] 2026-12-03T14:00 → 2026-12-03T15:30 | Vysočanská V - "Véčka" akce pro seniory |  | Sokolovská 14/324 📷
   [p9 sen] 2026-12-03T14:00 → 2026-12-03T15:30 | Vánoce pro seniory - vystoupení v Divadle Gong |  |  📷
-  [mkp deti] 2026-12-03T15:15 → 2026-12-03T16:15 | Doučování ve Vysočanech | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp vzd] 2026-12-03T17:00 → 2026-12-03T18:00 | Syndrom vyhoření pod lupou | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2026-12-03T17:00 → 2026-12-03T18:00 | Čtvrtek s pohádkou | Knihovna Vysočany | Zbuzkova 285/34 📷
   [p9 vys] 2026-12-04 → 2027-01-02 | Simandl - God of chaos |  |  📷
@@ -37,7 +34,7 @@ s fotkou: 71, se souřadnicemi: 58, zdarma: 51, zrušeno: 1
   [p9 vzd] 2026-12-09T17:00 → 2026-12-09T21:00 | Kreativní dílna v Galerii 9 |  | Sokolovská 324/14 📷
   [p14 vys] 2026-12-09T18:30 → 2026-12-09T18:30 | Koncert v Galerii 14 – 9. 12. 2026 | Galerie 14 | 11, nám. Plukovníka Vlčka 686, 198 00 Pr 📷
   [mkp deti] 2026-12-09T19:00 → 2026-12-09T20:00 | Kvízový večer | Knihovna Vysočany | Zbuzkova 285/34 📷
-  [mkp sen] 2026-12-10T14:00 → 2026-12-10T15:00 | Cvičení na židlích se sdílením zkušeností | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp sen] 2026-12-10T14:00 → 2026-12-10T15:00 | Cvičení na židlích: zrušeno | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2026-12-10T15:00 → 2026-12-10T16:00 | Vánoční tvoření na Proseku | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2026-12-10T15:10 → 2026-12-10T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2026-12-10T15:15 → 2026-12-10T16:15 | Doučování ve Vysočanech | Knihovna Vysočany | Zbuzkova 285/34 📷
