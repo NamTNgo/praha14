@@ -1,20 +1,13 @@
-p9: 23 akcí
-p14: 10 akcí
-mkp: 37 akcí
+p9: 19 akcí
+p14: 9 akcí
+mkp: 55 akcí
 
-celkem 70 akcí; kategorie: {'vzd': 10, 'vys': 5, 'sen': 10, 'kult': 17, 'deti': 28}
-s fotkou: 68, se souřadnicemi: 55, zdarma: 48, zrušeno: 2
+celkem 83 akcí; kategorie: {'vzd': 9, 'vys': 6, 'kult': 20, 'deti': 37, 'sen': 11}
+s fotkou: 81, se souřadnicemi: 70, zdarma: 65, zrušeno: 2
   [p14 vzd] 2026-09-22T16:00 → 2027-06-29 | Angličtina v knihovně |  | Hloubětínská 1138/5
   [p9 vys] 2026-11-10 → 2026-12-10 | T. svatošová - Aequilibrium | Galerie 9 | Sokolovská 324 📷
-  [p9 sen] 2026-11-10T14:00 → 2026-12-03T14:00 | Vysočanská V - "Véčka" akce pro seniory |  | Sokolovská 14/324 📷
   [p9 kult] 2026-12-01T17:00 → 2026-12-21T10:00 | VÁNOCE 2026 na Praze 9 |  |  📷
-  [p9 sen] 2026-12-02T14:00 → 2026-12-03T14:00 | Vánoce pro seniory - vystoupení v Divadle Gong |  |  📷
   [p9 vzd] 2026-12-02T17:00 → 2026-12-16T17:00 | Kreativní dílna v Galerii 9 |  | Sokolovská 324/14 📷
-  [p14 kult] 2026-12-03T12:00 → 2026-12-03T12:00 | Vánoční setkání s petanque | Plechárna černý Most | Bryksova 1002/20 📷
-  [p9 sen] 2026-12-03T14:00 → 2026-12-03T15:30 | Vysočanská V - "Véčka" akce pro seniory |  | Sokolovská 14/324 📷
-  [p9 sen] 2026-12-03T14:00 → 2026-12-03T15:30 | Vánoce pro seniory - vystoupení v Divadle Gong |  |  📷
-  [mkp vzd] 2026-12-03T17:00 → 2026-12-03T18:00 | Syndrom vyhoření pod lupou | Knihovna Prosek | Měšická 806/3 📷
-  [mkp deti] 2026-12-03T17:00 → 2026-12-03T18:00 | Čtvrtek s pohádkou | Knihovna Vysočany | Zbuzkova 285/34 📷
   [p9 vys] 2026-12-04 → 2027-01-02 | Simandl - God of chaos |  |  📷
   [mkp vzd] 2026-12-04T17:00 → 2026-12-04T19:00 | Háčkování a pletení pro začátečníky: zrušeno | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2026-12-05T11:00 → 2026-12-05T12:00 | O třech bratrech a obřisku | Knihovna Černý Most | Bobkova 534/47 📷
@@ -72,5 +65,25 @@ s fotkou: 68, se souřadnicemi: 55, zdarma: 48, zrušeno: 2
   [p14 kult] 2026-12-25T15:00 → 2026-12-25T15:00 | Česká mše Vánoční – J. J. Ryba | Kostel sv. Bartoloměje | Prelátská 12 📷
   [mkp deti] 2026-12-29T16:00 → 2026-12-29T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
   [mkp deti] 2026-12-30T15:00 → 2026-12-30T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
+  [mkp deti] 2027-01-05T16:30 → 2027-01-05T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-06T16:00 → 2027-01-06T18:00 | Výtvarná dílna: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
   [p14 vys] 2027-01-06T18:30 → 2027-01-06T18:30 | Vernisáž výstavy v Galerii 14 | Galerie 14 | 11, nám. Plukovníka Vlčka 686, 198 00 Pr 📷
   [p14 vys] 2027-01-07T14:00 → 2027-01-28 | Výstava v Galerii 14 | Galerie 14 | 11, nám. Plukovníka Vlčka 686, 198 00 Pr 📷
+  [mkp kult] 2027-01-07T17:00 → 2027-01-07T18:00 | Muzikoterapeutická relaxace | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp vys] 2027-01-11T17:30 → 2027-01-11T18:30 | Svět venku, svět uvnitř – vernisáž výstavy | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp sen] 2027-01-12T10:00 → 2027-01-12T12:00 | Seniorská setkání: karetní hry | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp sen] 2027-01-12T14:00 → 2027-01-12T15:00 | Cvičení na židlích pro seniory: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-12T16:30 → 2027-01-12T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-14T15:10 → 2027-01-14T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp kult] 2027-01-15T14:00 → 2027-01-15T15:30 | Konverzační klub češtiny | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp kult] 2027-01-16T14:00 → 2027-01-16T16:30 | Sdílení v kruhu | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp sen] 2027-01-19T14:00 → 2027-01-19T15:00 | Cvičení na židlích pro seniory: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-19T16:00 → 2027-01-19T17:00 | Cesta do pohádky: Černý Most | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-19T16:30 → 2027-01-19T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp sen] 2027-01-26T10:00 → 2027-01-26T12:00 | Seniorská setkání: karetní hry | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp sen] 2027-01-26T14:00 → 2027-01-26T15:00 | Cvičení na židlích pro seniory: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-26T16:30 → 2027-01-26T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-27T16:00 → 2027-01-27T18:00 | Hrací odpoledne: puzzle | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-28T15:10 → 2027-01-28T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp kult] 2027-01-29T14:00 → 2027-01-29T15:30 | Konverzační klub češtiny | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-02T16:30 → 2027-02-02T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
