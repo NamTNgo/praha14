@@ -1,15 +1,14 @@
 p9: 19 akcí
 p14: 9 akcí
-mkp: 55 akcí
+mkp: 56 akcí
 
-celkem 83 akcí; kategorie: {'vzd': 9, 'vys': 6, 'kult': 20, 'deti': 37, 'sen': 11}
-s fotkou: 81, se souřadnicemi: 70, zdarma: 65, zrušeno: 2
+celkem 84 akcí; kategorie: {'vzd': 9, 'vys': 6, 'kult': 20, 'deti': 38, 'sen': 11}
+s fotkou: 82, se souřadnicemi: 71, zdarma: 66, zrušeno: 1
   [p14 vzd] 2026-09-22T16:00 → 2027-06-29 | Angličtina v knihovně |  | Hloubětínská 1138/5
   [p9 vys] 2026-11-10 → 2026-12-10 | T. svatošová - Aequilibrium | Galerie 9 | Sokolovská 324 📷
   [p9 kult] 2026-12-01T17:00 → 2026-12-21T10:00 | VÁNOCE 2026 na Praze 9 |  |  📷
   [p9 vzd] 2026-12-02T17:00 → 2026-12-16T17:00 | Kreativní dílna v Galerii 9 |  | Sokolovská 324/14 📷
   [p9 vys] 2026-12-04 → 2027-01-02 | Simandl - God of chaos |  |  📷
-  [mkp vzd] 2026-12-04T17:00 → 2026-12-04T19:00 | Háčkování a pletení pro začátečníky: zrušeno | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2026-12-05T11:00 → 2026-12-05T12:00 | O třech bratrech a obřisku | Knihovna Černý Most | Bobkova 534/47 📷
   [p9 deti] 2026-12-05T14:00 → 2026-12-05T18:00 | Mikulášská diskotéka |  |  📷
   [p9 deti] 2026-12-05T15:30 → 2026-12-05T18:30 | Mikulášská nadílka v restauraci Podviňák |  | Kovanecká 2507/34 📷
@@ -22,13 +21,11 @@ s fotkou: 81, se souřadnicemi: 70, zdarma: 65, zrušeno: 2
   [mkp kult] 2026-12-08T15:00 → 2026-12-08T16:00 | Maturitní čajovna: Franz Kafka | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp deti] 2026-12-08T16:00 → 2026-12-08T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
   [mkp deti] 2026-12-08T16:30 → 2026-12-08T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
-  [mkp deti] 2026-12-09T15:00 → 2026-12-09T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [p9 kult] 2026-12-09T16:00 → 2026-12-09T19:00 | VÁNOCE 2026 na Praze 9 |  |  📷
   [p9 vzd] 2026-12-09T17:00 → 2026-12-09T21:00 | Kreativní dílna v Galerii 9 |  | Sokolovská 324/14 📷
   [p14 vys] 2026-12-09T18:30 → 2026-12-09T18:30 | Koncert v Galerii 14 – 9. 12. 2026 | Galerie 14 | 11, nám. Plukovníka Vlčka 686, 198 00 Pr 📷
   [mkp deti] 2026-12-09T19:00 → 2026-12-09T20:00 | Kvízový večer | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp sen] 2026-12-10T14:00 → 2026-12-10T15:00 | Cvičení na židlích: zrušeno | Knihovna Černý Most | Bobkova 534/47 📷
-  [mkp deti] 2026-12-10T15:00 → 2026-12-10T16:00 | Vánoční tvoření na Proseku | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2026-12-10T15:10 → 2026-12-10T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2026-12-10T15:15 → 2026-12-10T16:15 | Doučování ve Vysočanech | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp vzd] 2026-12-10T17:00 → 2026-12-10T18:00 | Když se rodiče neshodnou | Knihovna Černý Most | Bobkova 534/47 📷
@@ -48,8 +45,6 @@ s fotkou: 81, se souřadnicemi: 70, zdarma: 65, zrušeno: 2
   [mkp deti] 2026-12-15T16:00 → 2026-12-15T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
   [mkp deti] 2026-12-15T16:00 → 2026-12-15T17:00 | Cesta do pohadky | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2026-12-15T16:30 → 2026-12-15T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
-  [mkp deti] 2026-12-15T17:00 → 2026-12-15T18:00 | Pohádková babička na Proseku | Knihovna Prosek | Měšická 806/3 📷
-  [mkp deti] 2026-12-16T15:00 → 2026-12-16T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2026-12-16T16:00 → 2026-12-16T18:00 | Hrací odpoledne – Harry Potter | Knihovna Černý Most | Bobkova 534/47 📷
   [p9 vzd] 2026-12-16T17:00 → 2026-12-16T17:00 | Kreativní dílna v Galerii 9 |  | Sokolovská 324/14 📷
   [p14 kult] 2026-12-16T18:00 → 2026-12-16T18:00 | Na hravé struně Vánoc | SŠ podnikání a gastronomie | Za černým mostem 362/3
@@ -61,28 +56,34 @@ s fotkou: 81, se souřadnicemi: 70, zdarma: 65, zrušeno: 2
   [p9 kult] 2026-12-21T10:00 → 2026-12-21T12:00 | VÁNOCE 2026 na Praze 9 |  |  📷
   [mkp deti] 2026-12-22T16:00 → 2026-12-22T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
   [mkp deti] 2026-12-22T16:30 → 2026-12-22T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
-  [mkp deti] 2026-12-23T15:00 → 2026-12-23T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [p14 kult] 2026-12-25T15:00 → 2026-12-25T15:00 | Česká mše Vánoční – J. J. Ryba | Kostel sv. Bartoloměje | Prelátská 12 📷
   [mkp deti] 2026-12-29T16:00 → 2026-12-29T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
-  [mkp deti] 2026-12-30T15:00 → 2026-12-30T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2027-01-05T16:30 → 2027-01-05T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-06T15:00 → 2027-01-06T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2027-01-06T16:00 → 2027-01-06T18:00 | Výtvarná dílna: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
   [p14 vys] 2027-01-06T18:30 → 2027-01-06T18:30 | Vernisáž výstavy v Galerii 14 | Galerie 14 | 11, nám. Plukovníka Vlčka 686, 198 00 Pr 📷
   [p14 vys] 2027-01-07T14:00 → 2027-01-28 | Výstava v Galerii 14 | Galerie 14 | 11, nám. Plukovníka Vlčka 686, 198 00 Pr 📷
+  [mkp deti] 2027-01-07T15:00 → 2027-01-07T16:30 | Čtenářský klub pro mládež na Proseku | Knihovna Prosek | Měšická 806/3 📷
   [mkp kult] 2027-01-07T17:00 → 2027-01-07T18:00 | Muzikoterapeutická relaxace | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp vys] 2027-01-11T17:30 → 2027-01-11T18:30 | Svět venku, svět uvnitř – vernisáž výstavy | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp sen] 2027-01-12T10:00 → 2027-01-12T12:00 | Seniorská setkání: karetní hry | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp sen] 2027-01-12T14:00 → 2027-01-12T15:00 | Cvičení na židlích pro seniory: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-01-12T16:30 → 2027-01-12T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-13T15:00 → 2027-01-13T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2027-01-14T15:10 → 2027-01-14T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-14T16:00 → 2027-01-14T19:00 | Hraní deskových her a turnaj ve hře Kočičí kousky | Knihovna Prosek | Měšická 806/3 📷
   [mkp kult] 2027-01-15T14:00 → 2027-01-15T15:30 | Konverzační klub češtiny | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp kult] 2027-01-16T14:00 → 2027-01-16T16:30 | Sdílení v kruhu | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp sen] 2027-01-19T14:00 → 2027-01-19T15:00 | Cvičení na židlích pro seniory: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-01-19T16:00 → 2027-01-19T17:00 | Cesta do pohádky: Černý Most | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-01-19T16:30 → 2027-01-19T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp vzd] 2027-01-19T16:30 → 2027-01-19T17:30 | Ženské vynálezy | Knihovna Prosek | Měšická 806/3 📷
+  [mkp deti] 2027-01-20T15:00 → 2027-01-20T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [mkp sen] 2027-01-26T10:00 → 2027-01-26T12:00 | Seniorská setkání: karetní hry | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp sen] 2027-01-26T14:00 → 2027-01-26T15:00 | Cvičení na židlích pro seniory: leden 2027 | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-01-26T16:30 → 2027-01-26T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-01-26T17:00 → 2027-01-26T18:00 | Pohádková babička na Proseku | Knihovna Prosek | Měšická 806/3 📷
+  [mkp deti] 2027-01-27T15:00 → 2027-01-27T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
   [mkp deti] 2027-01-27T16:00 → 2027-01-27T18:00 | Hrací odpoledne: puzzle | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-01-28T15:10 → 2027-01-28T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp kult] 2027-01-29T14:00 → 2027-01-29T15:30 | Konverzační klub češtiny | Knihovna Černý Most | Bobkova 534/47 📷
