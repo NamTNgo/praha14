@@ -1,5 +1,4 @@
-Praha 9: na desce 80 vyhlášek
+Praha 9: na desce 77 vyhlášek
 Praha 14: vyhlášek odboru výstavby 1
-nových stavebních vyhlášek ke zpracování: 1
-  + [oop] Návrh OOP - Výstavba dobíjecích stanic OBI Prosek · Komunikace · prosek (ku)
+nových stavebních vyhlášek ke zpracování: 0
 záměrů v datech: 29 (s polohou 28), dopravních opatření: 3
