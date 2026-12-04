@@ -1,3 +1,3 @@
-DATEX: staženo 28156745 B za 1 s (pokus 1)
-DATEX: 3348 situačních záznamů -> 3 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 3140 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 47 prošlé
-  jiné druhy událostí: [('publicevent', 36), ('abnormaltraffic', 30), ('conditions', 24), ('poorenvironmentconditions', 19), ('carparks', 13), ('environmentalobstruction', 12), ('authorityoperation', 11), ('weatherrelatedroadconditions', 7), ('nonweatherrelatedroadconditions', 2), ('disturbanceactivity', 2), ('generalinstructionormessagetoroadusers', 1)]
+DATEX: staženo 27970814 B za 1 s (pokus 1)
+DATEX: 3334 situačních záznamů -> 3 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 3139 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 47 prošlé
+  jiné druhy událostí: [('publicevent', 36), ('abnormaltraffic', 22), ('conditions', 19), ('poorenvironmentconditions', 18), ('carparks', 13), ('environmentalobstruction', 12), ('authorityoperation', 12), ('weatherrelatedroadconditions', 6), ('nonweatherrelatedroadconditions', 3), ('generalinstructionormessagetoroadusers', 1), ('equipmentorsystemfault', 1), ('disturbanceactivity', 1)]
