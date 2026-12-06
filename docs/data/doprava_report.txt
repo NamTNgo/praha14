@@ -1,7 +1,7 @@
 ulic z RÚIAN: 507
-DATEX: staženo 24952846 B za 1 s (pokus 1)
-DATEX: 3189 situačních záznamů -> 3 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 3039 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 47 prošlé
-  jiné druhy událostí: [('publicevent', 33), ('conditions', 12), ('environmentalobstruction', 12), ('poorenvironmentconditions', 11), ('abnormaltraffic', 10), ('authorityoperation', 8), ('carparks', 5), ('nonweatherrelatedroadconditions', 4), ('weatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1), ('disturbanceactivity', 1)]
+DATEX: staženo 22380915 B za 1 s (pokus 1)
+DATEX: 3038 situačních záznamů -> 3 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 2907 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 47 prošlé
+  jiné druhy událostí: [('publicevent', 21), ('conditions', 13), ('environmentalobstruction', 12), ('authorityoperation', 9), ('poorenvironmentconditions', 9), ('abnormaltraffic', 7), ('nonweatherrelatedroadconditions', 3), ('carparks', 3), ('weatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1)]
 čištění P14: 1 PDF na https://www.praha14.cz/urad-mestske-casti/blokove-cisteni-ulic/
   https://www.praha14.cz/app/uploads/sites/2/2026/10/TSK.pdf -> 9908 znaků textu
   bloků: 20, budoucích záznamů: 0
@@ -16,6 +16,8 @@ uzavírky P14 strana 1: 7 bloků
 uzavírky P14 strana 1: 15 bloků
 sloučení: 3 z NDIC + 2 z aktualit MČ (0 duplicit zahozeno)
 uzavirky: 5 záznamů
-zastavky: 260 záznamů
-výluky PID: 0 položek, klíče první: []
-pid: 0 záznamů
+zastavky: 262 záznamů
+výluky PID: 1 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
+  UKÁZKA:
+    {"priority": "normal", "display_type": "inline", "text": "Linka 303 ve 14:20 je o 30–35 min opožděna.", "text_en": null, "related_stops": [{"id": "U897Z5", "name": "Černý Most", "platform_code": "15"}, {"id": "U897Z5P", "name": "Černý Most", "platform_code": "15"}], "valid_from": "2026-12-06T14:20:00+01:00", "valid_to": "2026-12-06T14:57:00+01:00", "repeat": {"time_start": null, "time_end": null}, "id": "3e9c58fd-de77-4b61-8eaa-0493468721cb"}
+pid: 1 záznamů
