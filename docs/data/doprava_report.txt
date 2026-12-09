@@ -1,7 +1,7 @@
 ulic z RÚIAN: 507
-DATEX: staženo 24504386 B za 0 s (pokus 1)
-DATEX: 3171 situačních záznamů -> 3 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 2950 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 45 prošlé
-  jiné druhy událostí: [('abnormaltraffic', 48), ('conditions', 25), ('publicevent', 22), ('weatherrelatedroadconditions', 21), ('authorityoperation', 18), ('environmentalobstruction', 12), ('carparks', 12), ('poorenvironmentconditions', 5), ('disturbanceactivity', 4), ('nonweatherrelatedroadconditions', 3), ('generalinstructionormessagetoroadusers', 1), ('equipmentorsystemfault', 1)]
+DATEX: staženo 24869686 B za 1 s (pokus 1)
+DATEX: 3111 situačních záznamů -> 2 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 2908 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 45 prošlé
+  jiné druhy událostí: [('abnormaltraffic', 46), ('weatherrelatedroadconditions', 37), ('publicevent', 22), ('environmentalobstruction', 12), ('carparks', 12), ('conditions', 10), ('authorityoperation', 10), ('nonweatherrelatedroadconditions', 3), ('poorenvironmentconditions', 2), ('generalinstructionormessagetoroadusers', 1)]
 čištění P14: 1 PDF na https://www.praha14.cz/urad-mestske-casti/blokove-cisteni-ulic/
   https://www.praha14.cz/app/uploads/sites/2/2026/10/TSK.pdf -> 9908 znaků textu
   bloků: 20, budoucích záznamů: 0
@@ -14,10 +14,10 @@ uzavírky P9 strana 2: 12 bloků
 uzavírky P9 strana 3: 1 bloků
 uzavírky P14 strana 1: 7 bloků
 uzavírky P14 strana 1: 15 bloků
-sloučení: 3 z NDIC + 2 z aktualit MČ (0 duplicit zahozeno)
-uzavirky: 5 záznamů
-zastavky: 262 záznamů
-výluky PID: 1 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
+sloučení: 2 z NDIC + 2 z aktualit MČ (0 duplicit zahozeno)
+uzavirky: 4 záznamů
+zastavky: 261 záznamů
+výluky PID: 2 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
   UKÁZKA:
     {"priority": "low", "display_type": "general", "text": "Provoz bude obnoven v neděli 13. prosince.", "text_en": "Service will resume on Sunday, December 19th.", "related_stops": [{"id": "U34Z1P", "name": "Biskupcova", "platform_code": "A"}, {"id": "U34Z2P", "name": "Biskupcova", "platform_code": "B"}, {"id": "U469Z2P", "name": "Nákladové nádraží Žižkov", "platform_code": "B"}], "valid_from": "2026-12-07T12:00:00+01:00", "valid_to": "2026-12-18T05:00:00+01:00", "repeat": {"time_start": null, "time_end": null}, "id": "bb852a60-3a5d-4635-b2d2-8e30f1b7d6a6"}
 pid: 0 záznamů
