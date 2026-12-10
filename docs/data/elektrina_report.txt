@@ -1,3 +1,6 @@
-Praha 9: oznámení PRE na desce 1
+Praha 9: oznámení PRE na desce 2
 Praha 14: oznámení PRE na desce 1
+nové: Predistribuce, a.s., oznámení o přerušení dodávky elektřiny
+    OCR: 2561 znaků
+    dny ? None–None · adres 7 · ulic bez čísla Libeň
 výstup: 2 plánovaných přerušení v Praze 9/14
