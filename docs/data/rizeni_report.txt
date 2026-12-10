@@ -1,5 +1,5 @@
-Praha 9: na desce 77 vyhlášek
-Praha 14: vyhlášek odboru výstavby 1
+Praha 9: na desce 76 vyhlášek
+Praha 14: vyhlášek odboru výstavby 2
 nových stavebních vyhlášek ke zpracování: 1
-  + [rozhodnuto] Bytový dům Rosala · Bytový dům · hloubetin (ku)
-záměrů v datech: 31 (s polohou 30), dopravních opatření: 3
+  + [zahajeno] Bytový dům Dvořišťská · Bytový dům · ulice Dvořišťská (ulice)
+záměrů v datech: 32 (s polohou 31), dopravních opatření: 2
