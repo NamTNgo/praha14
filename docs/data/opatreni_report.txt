@@ -1,3 +1,5 @@
-Praha 9: opatření na desce 2
-Praha 14: přechodných úprav provozu na desce 8
-výstup: 1 platných opatření
+Praha 9: opatření na desce 3
+Praha 14: přechodných úprav provozu na desce 9
+nové: Všeobecný DIR 2027 - OOP · 2027-01-01–2027-12-31 · ? · provádění údržby těchto komunikací
+nové: 835, Opatření obecné povahy - přechodné úpravy provozu v ul. · 2026-12-11–2027-02-28 · Broumarská · výstavby nových bytových domů
+výstup: 2 platných opatření
