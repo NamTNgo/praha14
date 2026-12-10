@@ -1,4 +1,4 @@
-událostí PVK celkem: 14, v Praze 9/14: 3 (probíhá 3, plánované 0), náhradních zásobování: 0
+událostí PVK celkem: 18, v Praze 9/14: 3 (probíhá 3, plánované 0), náhradních zásobování: 0
   probiha 2026-12-09T17:31 – 2026-12-10T15:00  1 adres  Prosecká 119
-  probiha 2026-12-09T19:17 – 2026-12-10T15:00  13 adres  K lučinám 16
-  probiha 2026-12-10T10:51 – 2026-12-10T22:00  28 adres  Kytlická 11
+  probiha 2026-12-09T19:17 – 2026-12-10T15:00  13 adres  K lučinám 3
+  probiha 2026-12-10T10:51 – 2026-12-10T22:00  28 adres  Lovosická 12
