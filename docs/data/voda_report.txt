@@ -1,3 +1,2 @@
-událostí PVK celkem: 10, v Praze 9/14: 2 (probíhá 2, plánované 0), náhradních zásobování: 0
-  probiha 2026-12-09T17:31 – 2026-12-10T18:00  13 adres  Jablonecká 2
-  probiha 2026-12-10T10:51 – 2026-12-10T22:00  28 adres  Kytlická 16
+událostí PVK celkem: 9, v Praze 9/14: 1 (probíhá 1, plánované 0), náhradních zásobování: 0
+  probiha 2026-12-10T10:51 – 2026-12-10T22:00  28 adres  Lovosická 10
