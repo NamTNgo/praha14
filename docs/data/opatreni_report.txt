@@ -1,5 +1,4 @@
-Praha 9: opatření na desce 3
+Praha 9: opatření na desce 4
 Praha 14: přechodných úprav provozu na desce 10
-nové: Zárybská - OOP (obnova vodovodního řadu) · 2027-01-18–2027-03-07 · Zárybská, Ctěnická, Poleradská, Přezletická, Martinovská, Miškovická, Brázdimská, Hlavenecká · obnovy vodovodního řadu
-nové: 843, Opatření obecné povahy - přechodné úpravy provozu v ul. · 2026-12-16–2027-02-04 · Pelušková · zajištění průjezdnosti jednosměrné ul
-výstup: 5 platných opatření
+nové: Opatření OP_FILM_Na Krocínce, Na Vysočanských vinicích · None–None · Na Krocínce, Na vysočanských vinicích · 
+výstup: 6 platných opatření
