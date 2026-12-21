@@ -1,4 +1,7 @@
-Praha 9: na desce 58 vyhlášek
+Praha 9: na desce 55 vyhlášek
 Praha 14: vyhlášek odboru výstavby 3
-nových stavebních vyhlášek ke zpracování: 0
-záměrů v datech: 33 (s polohou 32), dopravních opatření: 3
+nových stavebních vyhlášek ke zpracování: 3
+  + [oop] Výstavba BD, Mezitraťová · Bytový dům · ulice Mezitraťová (ulice)
+  + [jes] Novostavba BD Horní Hrdlořezská, poz. parc. č. 67/2, 67/5, 70/1 a 70/2 · Bytový dům · ulice Horní Hrdlořezská (ulice)
+  + [jes] Oprava komunikace Pod Šancemi, č. akce 13593, Spojovací - Jeřábová · Komunikace · ulice Pod šancemi (ulice)
+záměrů v datech: 35 (s polohou 34), dopravních opatření: 4
