@@ -1,13 +1,11 @@
 p9: 10 akcí
 p14: 6 akcí
-mkp: 49 akcí
+mkp: 47 akcí
 
-celkem 64 akcí; kategorie: {'vzd': 9, 'vys': 6, 'deti': 33, 'kult': 9, 'zdr': 1, 'sen': 6}
-s fotkou: 62, se souřadnicemi: 61, zdarma: 58, zrušeno: 0
+celkem 62 akcí; kategorie: {'vzd': 9, 'vys': 6, 'kult': 9, 'deti': 31, 'zdr': 1, 'sen': 6}
+s fotkou: 60, se souřadnicemi: 59, zdarma: 56, zrušeno: 0
   [p14 vzd] 2026-09-22T16:00 → 2027-06-29 | Angličtina v knihovně |  | Hloubětínská 1138/5
   [p9 vys] 2026-12-04 → 2027-01-02 | Simandl - God of chaos |  |  📷
-  [mkp deti] 2026-12-22T16:00 → 2026-12-22T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
-  [mkp deti] 2026-12-22T16:30 → 2026-12-22T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
   [p14 kult] 2026-12-25T15:00 → 2026-12-25T15:00 | Česká mše Vánoční – J. J. Ryba | Kostel sv. Bartoloměje | Prelátská 12 📷
   [mkp deti] 2026-12-29T16:00 → 2026-12-29T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
   [mkp zdr] 2027-01-04T16:00 → 2027-01-04T18:00 | Klub zdraví | Knihovna Vysočany | Zbuzkova 285/34 📷
