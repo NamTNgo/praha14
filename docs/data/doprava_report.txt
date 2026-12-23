@@ -1,7 +1,7 @@
 ulic z RÚIAN: 507
-DATEX: staženo 17592562 B za 1 s (pokus 1)
-DATEX: 2250 situačních záznamů -> 2 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 2091 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 46 prošlé
-  jiné druhy událostí: [('publicevent', 23), ('conditions', 20), ('poorenvironmentconditions', 15), ('environmentalobstruction', 12), ('carparks', 11), ('authorityoperation', 10), ('abnormaltraffic', 10), ('nonweatherrelatedroadconditions', 3), ('weatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1), ('infrastructuredamageobstruction', 1), ('equipmentorsystemfault', 1)]
+DATEX: staženo 18009672 B za 1 s (pokus 1)
+DATEX: 2256 situačních záznamů -> 2 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 2114 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 43 prošlé
+  jiné druhy událostí: [('publicevent', 25), ('conditions', 24), ('authorityoperation', 11), ('environmentalobstruction', 11), ('carparks', 11), ('abnormaltraffic', 7), ('nonweatherrelatedroadconditions', 3), ('weatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1)]
 čištění P14: 1 PDF na https://www.praha14.cz/urad-mestske-casti/blokove-cisteni-ulic/
   https://www.praha14.cz/app/uploads/sites/2/2026/10/TSK.pdf -> 9908 znaků textu
   bloků: 20, budoucích záznamů: 0
@@ -16,8 +16,6 @@ uzavírky P14 strana 1: 7 bloků
 uzavírky P14 strana 1: 15 bloků
 sloučení: 2 z NDIC + 3 z aktualit MČ (0 duplicit zahozeno)
 uzavirky: 5 záznamů
-zastavky: 263 záznamů
-výluky PID: 1 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
-  UKÁZKA:
-    {"priority": "low", "display_type": "general", "text": "Autobusy zde budou zastavovat od 23. prosince.", "text_en": "Buses will stop here from December 23rd.", "related_stops": [{"id": "U2731Z3P", "name": "Hodkovičky", "platform_code": "C"}], "valid_from": "2026-11-20T15:34:00+01:00", "valid_to": "2026-12-22T23:59:00+01:00", "repeat": {"time_start": null, "time_end": null}, "id": "7d28a52d-e3fa-4c4c-830e-1f0b52eb205f"}
+zastavky: 264 záznamů
+výluky PID: 0 položek, klíče první: []
 pid: 0 záznamů
