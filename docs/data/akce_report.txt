@@ -1,9 +1,9 @@
 p9: 10 akcí
 p14: 6 akcí
-mkp: 47 akcí
+mkp: 48 akcí
 
-celkem 62 akcí; kategorie: {'vzd': 9, 'vys': 6, 'kult': 9, 'deti': 31, 'zdr': 1, 'sen': 6}
-s fotkou: 60, se souřadnicemi: 59, zdarma: 56, zrušeno: 0
+celkem 63 akcí; kategorie: {'vzd': 9, 'vys': 6, 'kult': 9, 'deti': 32, 'zdr': 1, 'sen': 6}
+s fotkou: 61, se souřadnicemi: 60, zdarma: 57, zrušeno: 0
   [p14 vzd] 2026-09-22T16:00 → 2027-06-29 | Angličtina v knihovně |  | Hloubětínská 1138/5
   [p9 vys] 2026-12-04 → 2027-01-02 | Simandl - God of chaos |  |  📷
   [p14 kult] 2026-12-25T15:00 → 2026-12-25T15:00 | Česká mše Vánoční – J. J. Ryba | Kostel sv. Bartoloměje | Prelátská 12 📷
@@ -66,3 +66,4 @@ s fotkou: 60, se souřadnicemi: 59, zdarma: 56, zrušeno: 0
   [mkp deti] 2027-02-09T16:30 → 2027-02-09T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-02-11T15:10 → 2027-02-11T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-02-16T16:30 → 2027-02-16T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-23T16:30 → 2027-02-23T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
