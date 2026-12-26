@@ -1,7 +1,7 @@
 ulic z RÚIAN: 507
-DATEX: staženo 15132649 B za 0 s (pokus 1)
-DATEX: 2113 situačních záznamů -> 2 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 1995 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 44 prošlé
-  jiné druhy událostí: [('publicevent', 24), ('authorityoperation', 11), ('environmentalobstruction', 11), ('carparks', 11), ('conditions', 7), ('weatherrelatedroadconditions', 2), ('nonweatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1), ('abnormaltraffic', 1)]
+DATEX: staženo 15149188 B za 1 s (pokus 1)
+DATEX: 2138 situačních záznamů -> 2 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 2006 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 44 prošlé
+  jiné druhy událostí: [('publicevent', 21), ('authorityoperation', 13), ('environmentalobstruction', 11), ('carparks', 11), ('conditions', 10), ('abnormaltraffic', 8), ('weatherrelatedroadconditions', 6), ('nonweatherrelatedroadconditions', 3), ('generalinstructionormessagetoroadusers', 1)]
 čištění P14: 1 PDF na https://www.praha14.cz/urad-mestske-casti/blokove-cisteni-ulic/
   https://www.praha14.cz/app/uploads/sites/2/2026/10/TSK.pdf -> 9908 znaků textu
   bloků: 20, budoucích záznamů: 0
