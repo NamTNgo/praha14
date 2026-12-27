@@ -1,9 +1,9 @@
 p9: 10 akcí
 p14: 5 akcí
-mkp: 48 akcí
+mkp: 50 akcí
 
-celkem 62 akcí; kategorie: {'vzd': 9, 'vys': 6, 'deti': 32, 'zdr': 1, 'kult': 8, 'sen': 6}
-s fotkou: 60, se souřadnicemi: 59, zdarma: 57, zrušeno: 0
+celkem 64 akcí; kategorie: {'vzd': 9, 'vys': 6, 'deti': 33, 'zdr': 1, 'kult': 8, 'sen': 7}
+s fotkou: 62, se souřadnicemi: 61, zdarma: 59, zrušeno: 0
   [p14 vzd] 2026-09-22T16:00 → 2027-06-29 | Angličtina v knihovně |  | Hloubětínská 1138/5
   [p9 vys] 2026-12-04 → 2027-01-02 | Simandl - God of chaos |  |  📷
   [mkp deti] 2026-12-29T16:00 → 2026-12-29T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
@@ -66,3 +66,5 @@ s fotkou: 60, se souřadnicemi: 59, zdarma: 57, zrušeno: 0
   [mkp deti] 2027-02-11T15:10 → 2027-02-11T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-02-16T16:30 → 2027-02-16T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-02-23T16:30 → 2027-02-23T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp sen] 2027-02-25T10:00 → 2027-02-25T12:00 | Digitální poradna na Černém Mostě | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-25T15:10 → 2027-02-25T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
