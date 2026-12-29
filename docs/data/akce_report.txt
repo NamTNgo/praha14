@@ -1,12 +1,11 @@
 p9: 10 akcí
 p14: 5 akcí
-mkp: 50 akcí
+mkp: 66 akcí
 
-celkem 64 akcí; kategorie: {'vzd': 9, 'vys': 6, 'deti': 33, 'zdr': 1, 'kult': 8, 'sen': 7}
-s fotkou: 62, se souřadnicemi: 61, zdarma: 59, zrušeno: 0
+celkem 80 akcí; kategorie: {'vzd': 14, 'vys': 6, 'zdr': 1, 'deti': 43, 'kult': 9, 'sen': 7}
+s fotkou: 78, se souřadnicemi: 77, zdarma: 75, zrušeno: 0
   [p14 vzd] 2026-09-22T16:00 → 2027-06-29 | Angličtina v knihovně |  | Hloubětínská 1138/5
   [p9 vys] 2026-12-04 → 2027-01-02 | Simandl - God of chaos |  |  📷
-  [mkp deti] 2026-12-29T16:00 → 2026-12-29T16:45 | Angličtina v Hloubětíně | Knihovna Hloubětín | Hloubětínská 1138/5 📷
   [mkp zdr] 2027-01-04T16:00 → 2027-01-04T18:00 | Klub zdraví | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp deti] 2027-01-05T16:30 → 2027-01-05T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-01-06T15:00 → 2027-01-06T19:00 | Dračí hlídka | Knihovna Prosek | Měšická 806/3 📷
@@ -61,10 +60,27 @@ s fotkou: 62, se souřadnicemi: 61, zdarma: 59, zrušeno: 0
   [mkp deti] 2027-01-28T17:00 → 2027-01-28T18:00 | Čtvrtek s pohádkou | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp kult] 2027-01-29T14:00 → 2027-01-29T15:30 | Konverzační klub češtiny | Knihovna Černý Most | Bobkova 534/47 📷
   [p9 kult] 2027-01-29T17:00 → 2027-01-29T20:00 | Cyklus koncertů komorní hudby | Obřadní síň | Sokolovská 324/14 📷
+  [mkp vzd] 2027-02-01T16:10 → 2027-02-01T17:10 | Doučování angličtiny | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp deti] 2027-02-02T16:30 → 2027-02-02T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-04T15:15 → 2027-02-04T16:15 | Doučování ve Vysočanech | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp deti] 2027-02-04T17:00 → 2027-02-04T18:00 | Čtvrtek s pohádkou | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp vzd] 2027-02-08T15:00 → 2027-02-08T19:00 | Linoryt | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp vzd] 2027-02-08T16:10 → 2027-02-08T17:10 | Doučování angličtiny | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp kult] 2027-02-09T15:00 → 2027-02-09T16:00 | Maturitní čajovna: Václav Havel | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp deti] 2027-02-09T16:30 → 2027-02-09T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-10T19:00 → 2027-02-10T20:00 | Kvízový večer | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp deti] 2027-02-11T15:10 → 2027-02-11T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-11T15:15 → 2027-02-11T16:15 | Doučování ve Vysočanech | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp deti] 2027-02-11T17:00 → 2027-02-11T18:00 | Čtvrtek s pohádkou | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp deti] 2027-02-15T16:00 → 2027-02-15T18:00 | Můj šálek čaje | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp vzd] 2027-02-15T16:10 → 2027-02-15T17:10 | Doučování angličtiny | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp deti] 2027-02-16T16:30 → 2027-02-16T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-18T15:15 → 2027-02-18T16:15 | Doučování ve Vysočanech | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp deti] 2027-02-18T17:00 → 2027-02-18T18:00 | Čtvrtek s pohádkou | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp vzd] 2027-02-22T16:10 → 2027-02-22T17:10 | Doučování angličtiny | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp deti] 2027-02-22T17:00 → 2027-02-22T19:30 | Sešit a záložka | Knihovna Vysočany | Zbuzkova 285/34 📷
   [mkp deti] 2027-02-23T16:30 → 2027-02-23T18:30 | Doučování na Černém Mostě II | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp sen] 2027-02-25T10:00 → 2027-02-25T12:00 | Digitální poradna na Černém Mostě | Knihovna Černý Most | Bobkova 534/47 📷
   [mkp deti] 2027-02-25T15:10 → 2027-02-25T16:10 | Doučování na Černém Mostě I | Knihovna Černý Most | Bobkova 534/47 📷
+  [mkp deti] 2027-02-25T15:15 → 2027-02-25T16:15 | Doučování ve Vysočanech | Knihovna Vysočany | Zbuzkova 285/34 📷
+  [mkp deti] 2027-02-25T17:00 → 2027-02-25T18:00 | Čtvrtek s pohádkou | Knihovna Vysočany | Zbuzkova 285/34 📷
