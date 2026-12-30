@@ -1,4 +1,5 @@
 Praha 9: na desce 51 vyhlášek
-Praha 14: vyhlášek odboru výstavby 1
-nových stavebních vyhlášek ke zpracování: 0
-záměrů v datech: 35 (s polohou 34), dopravních opatření: 3
+Praha 14: vyhlášek odboru výstavby 2
+nových stavebních vyhlášek ke zpracování: 1
+  + [zahajeno] Dočasná stavba autosalonu,Národních hrdinů č.p. 474 · Úprava fasády · ulice Národních hrdinů (ulice)
+záměrů v datech: 36 (s polohou 35), dopravních opatření: 3
