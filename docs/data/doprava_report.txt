@@ -1,7 +1,7 @@
 ulic z RÚIAN: 507
-DATEX: staženo 16127481 B za 0 s (pokus 1)
-DATEX: 2130 situačních záznamů -> 2 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 2013 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 43 prošlé
-  jiné druhy událostí: [('publicevent', 18), ('conditions', 11), ('environmentalobstruction', 11), ('carparks', 11), ('authorityoperation', 10), ('abnormaltraffic', 4), ('weatherrelatedroadconditions', 2), ('nonweatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1)]
+DATEX: staženo 14028281 B za 1 s (pokus 1)
+DATEX: 1825 situačních záznamů -> 2 prací/uzavírek + 0 nehod pro P9/14; zahozeno: 1725 jiná část, 0 mimo souřadnice, 0 bez souřadnic, 38 prošlé
+  jiné druhy událostí: [('publicevent', 17), ('carparks', 11), ('environmentalobstruction', 9), ('conditions', 8), ('authorityoperation', 6), ('nonweatherrelatedroadconditions', 3), ('weatherrelatedroadconditions', 2), ('generalinstructionormessagetoroadusers', 1), ('abnormaltraffic', 1)]
 čištění P14: 1 PDF na https://www.praha14.cz/urad-mestske-casti/blokove-cisteni-ulic/
   https://www.praha14.cz/app/uploads/sites/2/2026/10/TSK.pdf -> 9908 znaků textu
   bloků: 20, budoucích záznamů: 0
@@ -17,7 +17,7 @@ uzavírky P14 strana 1: 15 bloků
 sloučení: 2 z NDIC + 1 z aktualit MČ (0 duplicit zahozeno)
 uzavirky: 3 záznamů
 zastavky: 264 záznamů
-výluky PID: 1 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
+výluky PID: 2 položek, klíče první: ['display_type', 'id', 'priority', 'related_stops', 'repeat', 'text', 'text_en', 'valid_from', 'valid_to']
   UKÁZKA:
-    {"priority": "low", "display_type": "inline", "text": "Od 1.1.2027 změna trasy 206. Linka jede z Hloubětína do konečné Starý Hloubětín (možnost přestupu na 110 směr Letňany).", "text_en": "From 1.1.2027 route change for line 206 in Hloubětín area.", "related_stops": [{"id": "U97Z3P", "name": "Dolní Počernice", "platform_code": "C"}], "valid_from": "2026-12-31T04:00:00+01:00", "valid_to": "2027-01-06T23:59:00+01:00", "repeat": {"time_start": null, "time_end": null}, "id": "edc726c3-5850-4f11-8884-a66e6c11b677"}
-pid: 1 záznamů
+    {"priority": "high", "display_type": "inline", "text": "Linka nejede tunelem, ale po povrchových komunikacích a je zpožděna.", "text_en": null, "related_stops": [{"id": "U717Z2P", "name": "Strossmayerovo náměstí", "platform_code": "B"}, {"id": "U115Z102P", "name": "Nádraží Holešovice", "platform_code": "2"}, {"id": "U115Z11P", "name": "Nádraží Holešovice", "platform_code": "I"}, {"id": "U115Z2P", "name": "Nádraží Holešovice", "platform_code": "H"}, {"id": "U115Z4P", "name": "Nádraží Holešovice", "platform_code": "B"}, {"id": "U163Z1P", "name": "Hradčanská", "platform_code": "A"}, {"id": "U163Z19P", "name": "Hradčanská", "platform_code": "F"}, {"id": "U163Z2P", "name": "Hradčanská", "platform_code": "B"}, {"id": "U305Z1P", "name": "Kuchyňka", "platform_code": "A"}, {"id": "U305Z2P", "name": "Kuchyňka", "platform_code": "B"}, {"id": "U321Z6P", "name": "Dejvická", "platform_code": "C"}, {"id": "U321Z7", "name": "Dejvická", "platform_code": "D"}, {"id": "U321Z7P", "name": "Dejvická", "platform_code": "D"}, {"id": "U324Z1P", "name": "Letenské náměstí", "platform_code": "A"}, {"id": "U324Z2P", "name": "Letenské náměstí", "platform_code": "B"}, {"id": "U514Z1P", "name": "Okrouhlická", "pl
+pid: 2 záznamů
