@@ -1,3 +1,3 @@
 projektů v databázi CAMP: 1330
 novostavby.com nedostupné (štítky prodeje vynechány): HTTP Error 403: Forbidden
-v okolí Prahy 9 a 14: 430 ({'stavi': 155, 'povoluje': 65, 'planuje': 150, 'hotovo': 60}); doplněno popisů: 0; obrázky: {'foto': 377, 'žádný': 33, 'plan': 20}
+v okolí Prahy 9 a 14: 430 ({'stavi': 154, 'povoluje': 65, 'planuje': 150, 'hotovo': 61}); doplněno popisů: 2; obrázky: {'foto': 377, 'žádný': 33, 'plan': 20}
